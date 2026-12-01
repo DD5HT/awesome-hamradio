@@ -161,6 +161,7 @@
 + [OpenEMS](https://www.openems.de/) a free and open-source electromagnetic field solver using the FDTD method.
 + [VOACAP](https://github.com/jawatson/voacapl) HF propagation prediction tool based on the ITU VOACAP engine.
 + [Radiopath](https://radiopath.org) Greenfield reimplementation of Radio Mobile Online for radio path simulations and hf prediction.
++ [Waveshed for QGIS](https://github.com/gian1312/waveshed-qgis) QGIS plugin for viewshed, radio coverage and point-to-point link analysis over terrain (ITM Model).
 
 ## Hardware
 
