@@ -155,6 +155,7 @@
 + [AFU Group Trainer](https://github.com/ccoors/afu-group-trainer) A tool that eases the collaborative learning for the (German) HAM exam by allowing each student to answer the questions during a learning session instead of just one person answering. (Currently only in German.)
 + [MorseRunner-CE](https://github.com/w7sst/MorseRunner) An effective practice tool for improving CW copying and pileup handling skills.
 
++ [Morse Code Audio](https://morse-code-audio.com/) A free browser Morse code translator and Koch-style listening trainer with adjustable speed and pitch.
 ### Simulation
 
 + [NEC2++](https://github.com/tmolteno/necpp) Numerical Electromagnetic Code in C++.
