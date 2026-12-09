@@ -71,6 +71,7 @@
   + [FreeDV](https://freedv.org/), an HF digital voice mode based upon Codec2.
   + [PyCodec2](https://github.com/gregorias/pycodec2) is an easy Python wrapper for Codec2.
   + [FreeDATA](https://github.com/DJ2LS/FreeDATA) is a free and open-source TNC with a GUI for codec2.
++ [Antennaut GPL pack](https://github.com/EduardoMoraton/antennaut-gpl) The open-source decoder pack of Antennaut: GPL decoders (FST4, MSK144, JS8, MT63, FreeDV, radiosondes, FLEX, trunking) ported to Rust and WebAssembly.
 
 ### POCSAG
 
