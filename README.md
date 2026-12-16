@@ -153,6 +153,7 @@
 ### Training
 
 + [AFU Group Trainer](https://github.com/ccoors/afu-group-trainer) A tool that eases the collaborative learning for the (German) HAM exam by allowing each student to answer the questions during a learning session instead of just one person answering. (Currently only in German.)
++ [HamFirst](https://hamfirst.com/) Free FCC amateur radio practice exams (Technician, General, Extra) in the browser, plus a Morse trainer, antenna calculators and band plan reference tools.
 + [MorseRunner-CE](https://github.com/w7sst/MorseRunner) An effective practice tool for improving CW copying and pileup handling skills.
 
 ### Simulation
