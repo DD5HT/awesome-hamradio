@@ -67,6 +67,7 @@
 
 + [multimon-ng](https://github.com/EliasOenal/multimon-ng) decodes many paging, AFSK modes, and similar, including POCSAG, FLEX, EAS.
 + [rtl_433](https://github.com/merbanan/rtl_433) Decodes a wide range of ISM band sensors and devices via RTL-SDR and other backends.
++ [cwvista](https://github.com/coulisse/cwvista) is a Linux terminal program that decodes Morse code (CW) from audio and also transmits it, as an audio tone or through Hamlib.
 + [Codec2](https://github.com/drowe67/codec2) is a FOSS ultra-low bitrate voice codec that's competitive from 3200 bits/s down to 450 bits/s.
   + [FreeDV](https://freedv.org/), an HF digital voice mode based upon Codec2.
   + [PyCodec2](https://github.com/gregorias/pycodec2) is an easy Python wrapper for Codec2.
