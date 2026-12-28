@@ -133,6 +133,7 @@
 + [pyhamtools](https://github.com/dh1tw/pyhamtools) is a set of functions and classes for Amateur Radio purposes.
 + [CSDR](https://github.com/ha7ilm/csdr) csdr is a command line tool to carry out DSP tasks for Software Defined Radio.
 + [fcc-uls-cli](https://github.com/isquividet/fcc-uls-cli) Zero-dependency Python CLI and library that lists the FCC ULS daily change feed, parses its pipe-delimited licence and application records, and searches it for a call sign.
++ [kym-rf-math](https://github.com/Kymopsis/rf-math) Free and open source JavaScript and Python library of tested RF formulas for VSWR, return loss, dBm, coax, attenuator pads, path loss and link budgets.
 
 ### Radio programming
 
